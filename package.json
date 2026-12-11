@@ -14,12 +14,12 @@
     "more-modern-css-reset": "^1.0.0"
   },
   "devDependencies": {
-    "@parcel/core": "^2.10.3",
-    "@parcel/packager-raw-url": "^2.10.3",
-    "@parcel/transformer-jsonld": "^2.10.3",
-    "@parcel/transformer-pug": "2.10.3",
+    "@parcel/core": "^2.16.4",
+    "@parcel/packager-raw-url": "^2.16.4",
+    "@parcel/transformer-jsonld": "^2.16.4",
+    "@parcel/transformer-pug": "^2.16.4",
     "@prettier/plugin-pug": "^3.0.0",
-    "parcel": "^2.10.3",
+    "parcel": "^2.16.4",
     "prettier": "^3.1.1",
     "stylelint": "^16.1.0",
     "stylelint-config-recess-order": "^4.4.0",
